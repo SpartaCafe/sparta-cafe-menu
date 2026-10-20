@@ -1030,7 +1030,7 @@ section,
   background: url("../img/about-bg.jpg") center center;
   background-size: cover;
   position: relative;
-  padding: 80px 0;
+  padding: 30px 0;
 }
 
 .about:before {
@@ -3495,4 +3495,51 @@ border-radius:10px !important;
 #musicToggle i,
 #scroll-top i {
   color: inherit !important;
+}
+
+/* Sparta Cafe - Align Menu Category Cards */
+#menu .menu-card,
+#menu .category-card,
+#menu .menu-category-card {
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Align category text consistently */
+#menu .menu-card h3,
+#menu .category-card h3,
+#menu .menu-category-card h3 {
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+/* Keep English and Arabic text centered */
+#menu .menu-card h3,
+#menu .category-card h3,
+#menu .menu-category-card h3 {
+  text-align: center;
+}
+
+/* Prevent long category names from breaking the layout */
+#menu .menu-card,
+#menu .category-card,
+#menu .menu-category-card {
+  min-height: 136px;
+  display: flex;
+  align-items: center;
+}
+
+/* Mobile adjustment */
+@media (max-width: 575px) {
+  #menu .menu-card,
+  #menu .category-card,
+  #menu .menu-category-card {
+    min-height: 136px;
+  }
+}
+
+/* Events Heading - White */
+.events-heading h2 {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
 }
