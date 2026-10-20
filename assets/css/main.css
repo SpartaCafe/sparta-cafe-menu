@@ -2472,3 +2472,1027 @@ border-radius:10px !important;
     font-size: 14px;
   }
 }
+
+/* Match menu item font to the main heading */
+#category-items .menu-item-english {
+  font-family: inherit !important;
+  font-weight: 700 !important;
+}
+
+/* Match English menu item font to section headings */
+#category-items .menu-item-english {
+  font-family: var(--heading-font) !important;
+  font-weight: 700 !important;
+}
+
+/* Restore Sparta Cafe floating buttons */
+#musicToggle,
+#scroll-top,
+.scroll-top {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 99999 !important;
+  position: fixed !important;
+  bottom: 24px !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Music button - bottom left */
+#musicToggle {
+  left: 24px !important;
+  right: auto !important;
+}
+
+/* Back to top - bottom right */
+#scroll-top,
+.scroll-top {
+  right: 24px !important;
+  left: auto !important;
+}
+
+
+/* Sparta Cafe - Events: Match the Menu Theme */
+
+.events-section {
+  background: #191815;
+  padding: 55px 0 45px;
+  margin: 0;
+  overflow: hidden;
+}
+
+.events-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.events-heading > span {
+  color: #cda45e;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.events-heading h2 {
+  color: #ffffff;
+  font-family: var(--heading-font);
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.events-heading p {
+  color: #cda45e;
+  font-size: 14px;
+  margin: 0;
+}
+
+.events-slider {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 8px 16px 20px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.events-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.event-card {
+  flex: 0 0 260px;
+  min-height: 235px;
+  box-sizing: border-box;
+  padding: 28px 22px;
+  text-align: center;
+  background: #111110;
+  border: 1px solid rgba(205, 164, 94, 0.2);
+  border-radius: 20px;
+  scroll-snap-align: start;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.event-card:hover {
+  border-color: rgba(205, 164, 94, 0.6);
+  transform: translateY(-3px);
+}
+
+.event-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 15%;
+  right: 15%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #cda45e,
+    transparent
+  );
+}
+
+.event-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+  border: 1px solid #cda45e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cda45e;
+  font-size: 25px;
+  background: #191815;
+  box-shadow: none;
+}
+
+.event-card h3 {
+  color: #cda45e;
+  font-family: var(--default-font);
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.event-card p {
+  color: #b9b0a0;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+@media (max-width: 575px) {
+  .events-section {
+    padding: 42px 0 38px;
+  }
+
+  .events-heading {
+    padding: 0 16px;
+    margin-bottom: 25px;
+  }
+
+  .events-heading h2 {
+    font-size: 26px;
+    line-height: 1.35;
+  }
+
+  .events-heading p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .events-slider {
+    gap: 14px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .event-card {
+    flex: 0 0 235px;
+    min-height: 220px;
+    padding: 25px 18px;
+    border-radius: 18px;
+  }
+}
+
+
+/* SPARTA CAFE - Luxury Events Cards */
+
+.events-section {
+  background: #191815;
+  padding: 55px 0 45px;
+  overflow: hidden;
+}
+
+.events-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.events-heading > span {
+  color: #cda45e;
+  font-family: var(--nav-font);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.events-heading h2 {
+  color: #fff;
+  font-family: var(--heading-font);
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.events-heading p {
+  color: #cda45e;
+  font-family: var(--default-font);
+  font-size: 14px;
+}
+
+.events-slider {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 12px 22px 24px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.events-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.event-card {
+  flex: 0 0 250px;
+  min-height: 210px;
+  box-sizing: border-box;
+  padding: 26px 20px;
+  text-align: center;
+  background: linear-gradient(145deg, #1c1b18, #111110);
+  border: 1px solid rgba(205, 164, 94, 0.25);
+  border-radius: 18px;
+  scroll-snap-align: start;
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease;
+}
+
+/* Soft golden light */
+.event-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 0%,
+    rgba(205, 164, 94, 0.16),
+    transparent 65%
+  );
+  opacity: 0.45;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  border-color: #cda45e;
+  background: linear-gradient(145deg, #242119, #111110);
+  box-shadow: 0 8px 28px rgba(205, 164, 94, 0.16);
+}
+
+.event-card:hover::before {
+  opacity: 1;
+}
+
+.event-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 16px;
+  border: 1px solid #cda45e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cda45e;
+  font-size: 25px;
+  box-shadow: 0 0 0 rgba(205, 164, 94, 0);
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.event-card:hover .event-icon {
+  background: #cda45e;
+  color: #111110;
+  box-shadow: 0 0 22px rgba(205, 164, 94, 0.3);
+  transform: scale(1.06);
+}
+
+.event-card h3 {
+  position: relative;
+  color: #f5f0e7;
+  font-family: var(--heading-font);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+
+.event-card p {
+  position: relative;
+  color: #c7a66b;
+  font-family: var(--default-font);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+@media (max-width: 575px) {
+  .events-section {
+    padding: 42px 0 35px;
+  }
+
+  .events-heading {
+    padding: 0 16px;
+    margin-bottom: 22px;
+  }
+
+  .events-heading h2 {
+    font-size: 25px;
+  }
+
+  .events-heading p {
+    font-size: 13px;
+  }
+
+  .events-slider {
+    flex-direction: row !important;
+    gap: 14px;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    padding: 10px 18px 22px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .event-card {
+    flex: 0 0 250px !important;
+    width: 250px;
+    min-height: 200px;
+    padding: 24px 18px;
+    margin: 0 !important;
+    border-radius: 18px;
+  }
+}
+
+@media (hover: none) {
+  .event-card:active {
+    border-color: #cda45e;
+    box-shadow: 0 0 22px rgba(205, 164, 94, 0.2);
+    transform: scale(0.98);
+  }
+}
+
+/* Events Cards - Side by Side */
+
+.events-slider {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 14px !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  padding: 12px 18px 24px !important;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.events-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.event-card {
+  flex: 0 0 250px !important;
+  width: 250px !important;
+  min-width: 250px !important;
+  max-width: 250px !important;
+  margin: 0 !important;
+  scroll-snap-align: start;
+  box-sizing: border-box;
+}
+
+@media (max-width: 575px) {
+  .events-slider {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+  }
+
+  .event-card {
+    flex: 0 0 235px !important;
+    width: 235px !important;
+    min-width: 235px !important;
+    max-width: 235px !important;
+  }
+}
+
+/* Sparta Cafe - Events Cards Spacing */
+.events-section {
+  padding: 35px 0 20px;
+}
+
+.events-heading {
+  margin-bottom: 20px;
+}
+
+.events-slider {
+  gap: 10px;
+  padding: 5px 4px 10px;
+}
+
+.event-card {
+  flex: 0 0 210px;
+  min-height: 180px;
+  padding: 18px 14px;
+  border-radius: 20px;
+}
+
+/* Smaller event icons */
+.event-icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+/* Tighter text spacing */
+.event-card h3 {
+  margin-bottom: 7px;
+}
+
+.event-card p {
+  line-height: 1.6;
+}
+
+@media (max-width: 575px) {
+  .events-section {
+    padding: 28px 0 14px;
+  }
+
+  .events-heading {
+    margin-bottom: 16px;
+  }
+
+  .events-heading h2 {
+    margin-bottom: 8px;
+  }
+
+  .events-slider {
+    gap: 10px;
+    padding: 4px 12px 8px;
+  }
+
+  .event-card {
+    flex-basis: 210px;
+    min-height: 180px;
+    padding: 18px 14px;
+  }
+}
+
+/* Reduce Events-to-Menu Empty Space */
+.events-section {
+  padding-top: 25px !important;
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.events-heading {
+  margin-bottom: 14px !important;
+}
+
+.events-slider {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+#menu.menu.section {
+  padding-top: 25px !important;
+  margin-top: 0 !important;
+}
+
+#menu .section-title {
+  padding-bottom: 15px !important;
+  margin-bottom: 0 !important;
+}
+
+/* Mobile spacing */
+@media (max-width: 575px) {
+  .events-section {
+    padding-top: 22px !important;
+    padding-bottom: 0 !important;
+  }
+
+  #menu.menu.section {
+    padding-top: 20px !important;
+  }
+
+  #menu .section-title {
+    padding-bottom: 10px !important;
+  }
+}
+
+/* Smaller Events Cards - Mobile */
+@media (max-width: 575px) {
+  .events-slider .event-card {
+    flex: 0 0 180px !important;
+    min-height: 155px !important;
+    padding: 14px 10px !important;
+    border-radius: 17px !important;
+  }
+
+  .events-slider .event-icon {
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 21px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .events-slider .event-card h3 {
+    font-size: 15px !important;
+    margin-bottom: 6px !important;
+  }
+
+  .events-slider .event-card p {
+    font-size: 11px !important;
+    line-height: 1.5 !important;
+  }
+
+  .events-slider {
+    gap: 10px !important;
+  }
+}
+
+/* Events Cards - English Titles in Sparta Gold */
+.events-section .event-card h3:not([lang="ar"]) {
+  color: #D6A354 !important;
+  -webkit-text-fill-color: #D6A354 !important;
+}
+
+/* ========================================
+   SPARTA CAFE — EVENTS CARDS
+   Luxury Black & Gold Theme
+======================================== */
+
+.events-section {
+  background: #191815;
+  padding: 45px 0 38px;
+  overflow: hidden;
+}
+
+.events-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.events-heading > span {
+  display: inline-block;
+  color: #d6a354;
+  font-family: var(--default-font);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.events-heading h2 {
+  color: #f5f0e7;
+  font-family: var(--heading-font);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Horizontal scrolling */
+.events-slider {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 14px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 8px 2px 16px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #d6a354 transparent;
+}
+
+.events-slider::-webkit-scrollbar {
+  height: 4px;
+}
+
+.events-slider::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.events-slider::-webkit-scrollbar-thumb {
+  background: #d6a354;
+  border-radius: 10px;
+}
+
+/* Individual card */
+.event-card {
+  flex: 0 0 calc((100% - 42px) / 4);
+  min-width: 0;
+  min-height: 175px;
+  box-sizing: border-box;
+  padding: 18px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+
+  background: linear-gradient(
+    145deg,
+    #191815 0%,
+    #111110 100%
+  );
+
+  border: 1px solid rgba(214, 163, 84, 0.25);
+  border-radius: 20px;
+  scroll-snap-align: start;
+
+  position: relative;
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+/* Subtle golden shine */
+.event-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 18%;
+  right: 18%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d6a354,
+    transparent
+  );
+  opacity: 0.65;
+}
+
+/* Monochrome gold icon */
+.event-icon {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  margin: 0 auto 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #d6a354;
+  font-size: 23px;
+  line-height: 1;
+
+  border: 1px solid #d6a354;
+  border-radius: 50%;
+  background: rgba(214, 163, 84, 0.04);
+
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* English title — same heading font as menu */
+.event-card h3:not([lang="ar"]) {
+  color: #d6a354;
+  font-family: var(--heading-font);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0 0 6px;
+}
+
+/* Arabic title — same body font as menu */
+.event-card h3[lang="ar"] {
+  color: #f5f0e7;
+  font-family: var(--default-font);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Hover animation — desktop */
+@media (hover: hover) and (pointer: fine) {
+  .event-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(214, 163, 84, 0.8);
+    box-shadow: 0 8px 24px rgba(214, 163, 84, 0.09);
+    background: linear-gradient(
+      145deg,
+      #201d17 0%,
+      #111110 100%
+    );
+  }
+
+  .event-card:hover .event-icon {
+    background: rgba(214, 163, 84, 0.13);
+    box-shadow: 0 0 18px rgba(214, 163, 84, 0.2);
+    transform: scale(1.06);
+  }
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .event-card {
+    flex-basis: 220px;
+    min-height: 165px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+  .events-section {
+    padding: 32px 0 24px;
+  }
+
+  .events-heading {
+    margin-bottom: 20px;
+  }
+
+  .events-heading h2 {
+    font-size: 25px;
+  }
+
+  .events-slider {
+    gap: 10px;
+    padding: 6px 2px 12px;
+  }
+
+  .event-card {
+    flex-basis: 190px;
+    min-height: 155px;
+    padding: 14px 10px;
+    border-radius: 17px;
+  }
+
+  .event-icon {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+    font-size: 21px;
+    margin-bottom: 10px;
+  }
+
+  .event-card h3:not([lang="ar"]) {
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+
+  .event-card h3[lang="ar"] {
+    font-size: 14px;
+  }
+}
+
+/* Match Events Heading to Menu Heading */
+.events-heading h2 {
+  color: #cda45e !important;
+  font-family: var(--heading-font) !important;
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+
+@media (max-width: 575px) {
+  .events-heading h2 {
+    font-size: 25px;
+  }
+}
+
+/* ========================================
+   SPARTA CAFE - EVENTS CARDS COLORS
+======================================== */
+
+/* English titles - White */
+.events-section .event-card h3:not([lang="ar"]) {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  font-family: var(--heading-font) !important;
+}
+
+/* Arabic titles - Sparta Gold */
+.events-section .event-card h3[lang="ar"] {
+  color: #D6A354 !important;
+  -webkit-text-fill-color: #D6A354 !important;
+  font-family: var(--default-font) !important;
+}
+
+/* Card border - Gold */
+.events-section .event-card {
+  border: 1px solid rgba(214, 163, 84, 0.55) !important;
+  background: linear-gradient(
+    145deg,
+    #191815 0%,
+    #111110 100%
+  ) !important;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease !important;
+}
+
+/* Icon circle - Gold */
+.events-section .event-icon {
+  color: #D6A354 !important;
+  -webkit-text-fill-color: #D6A354 !important;
+  border: 1px solid #D6A354 !important;
+  background: rgba(214, 163, 84, 0.06) !important;
+  box-shadow: 0 0 12px rgba(214, 163, 84, 0.08);
+}
+
+/* Golden hover effect */
+@media (hover: hover) and (pointer: fine) {
+  .events-section .event-card:hover {
+    border-color: #D6A354 !important;
+    box-shadow: 0 8px 24px rgba(214, 163, 84, 0.14);
+    transform: translateY(-4px);
+  }
+
+  .events-section .event-card:hover .event-icon {
+    background: rgba(214, 163, 84, 0.15) !important;
+    box-shadow: 0 0 18px rgba(214, 163, 84, 0.22);
+  }
+}
+
+/* Golden top shine */
+.events-section .event-card::before {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #D6A354,
+    transparent
+  ) !important;
+}
+
+/* SPARTA CAFE - Unified Menu Typography Colors */
+
+/* English and Arabic product names */
+#category-items .menu-item-english,
+#category-items .menu-item-arabic,
+#category-items .menu-item-name,
+#category-items .menu-content a {
+  color: #F5F0E7 !important;
+  -webkit-text-fill-color: #F5F0E7 !important;
+}
+
+/* Prices */
+#category-items .menu-prices,
+#category-items .menu-prices span,
+#category-items .menu-prices-wrapper,
+#category-items .menu-prices-wrapper span,
+#category-items .menu-content > span {
+  color: #D6A354 !important;
+  -webkit-text-fill-color: #D6A354 !important;
+}
+
+/* Product descriptions */
+#category-items .menu-ingredients {
+  color: #B8B0A2 !important;
+  -webkit-text-fill-color: #B8B0A2 !important;
+}
+
+/* Main menu heading */
+.menu .section-title p {
+  color: #D6A354 !important;
+}
+
+/* Events section: keep the requested colors */
+.events-section .event-card h3:not([lang="ar"]) {
+  color: #F5F0E7 !important;
+}
+
+.events-section .event-card h3[lang="ar"] {
+  color: #D6A354 !important;
+}
+
+/* Sparta Cafe - Arabic Menu Names in Gold */
+#category-items .menu-item-arabic {
+  color: #D6A354 !important;
+  -webkit-text-fill-color: #D6A354 !important;
+}
+
+/* Keep English names warm white */
+#category-items .menu-item-english {
+  color: #F5F0E7 !important;
+  -webkit-text-fill-color: #F5F0E7 !important;
+}
+
+/* Sparta Cafe - Arabic Font */
+:lang(ar),
+[dir="rtl"] {
+  font-family: "Cairo", sans-serif !important;
+}
+
+/* All Categories - Floating Animation */
+.category-back-wrap {
+  position: fixed !important;
+  left: 50% !important;
+  bottom: 28px !important;
+  top: auto !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+  z-index: 99990 !important;
+  width: max-content !important;
+  margin: 0 !important;
+
+  animation: allCategoriesFloat 2s ease-in-out infinite !important;
+}
+
+.category-back-wrap .back-to-categories {
+  color: #D6A354 !important;
+  background: rgba(18, 17, 14, 0.55) !important;
+  border: 1px solid rgba(214, 163, 84, 0.8) !important;
+  border-radius: 50px !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 0 10px rgba(214, 163, 84, 0.12),
+    inset 0 0 8px rgba(214, 163, 84, 0.05);
+
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    color 0.3s ease !important;
+}
+
+.category-back-wrap .back-to-categories:hover {
+  color: #111110 !important;
+  background: #D6A354 !important;
+  box-shadow: 0 0 25px rgba(214, 163, 84, 0.55);
+}
+
+@keyframes allCategoriesFloat {
+  0%, 100% {
+    transform: translate(-50%, 0);
+  }
+  50% {
+    transform: translate(-50%, -10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-back-wrap {
+    animation: none !important;
+  }
+}
+
+/* Sparta Cafe - Unified Glass Floating Buttons */
+#musicToggle,
+#scroll-top,
+#scroll-top.active {
+  background: rgba(18, 17, 14, 0.55) !important;
+  color: #D6A354 !important;
+
+  border: 1px solid rgba(214, 163, 84, 0.8) !important;
+  border-radius: 50% !important;
+
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+
+  box-shadow:
+    0 0 10px rgba(214, 163, 84, 0.12),
+    inset 0 0 8px rgba(214, 163, 84, 0.05) !important;
+
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease !important;
+}
+
+/* Hover effect */
+#musicToggle:hover,
+#scroll-top:hover,
+#scroll-top.active:hover {
+  background: #D6A354 !important;
+  color: #111110 !important;
+  box-shadow: 0 0 25px rgba(214, 163, 84, 0.4) !important;
+  transform: translateY(-3px);
+}
+
+/* Keep icons consistent */
+#musicToggle i,
+#scroll-top i {
+  color: inherit !important;
+}

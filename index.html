@@ -34,6 +34,10 @@
   * Author: BootstrapMade.com
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
+  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body class="index-page">
@@ -145,6 +149,60 @@
     
     </section><!-- /About Section -->
 
+<
+<
+<
+<!-- Events & Celebrations Section -->
+<section id="events" class="events-section">
+  <div class="container">
+
+    <div class="events-heading">
+      <span>SPARTA EXPERIENCES</span>
+      <h2>Celebrate Your Special Moments</h2>
+    </div>
+
+    <div class="events-slider">
+
+      <!-- Birthday Parties -->
+      <article class="event-card">
+        <div class="event-icon" aria-hidden="true">
+          <i class="bi bi-cake2"></i>
+        </div>
+        <h3>Birthday Parties</h3>
+        <h3 lang="ar" dir="rtl">حفلات أعياد الميلاد</h3>
+      </article>
+
+      <!-- Engagement Parties -->
+      <article class="event-card">
+        <div class="event-icon" aria-hidden="true">
+          <i class="bi bi-gem"></i>
+        </div>
+        <h3>Engagement Parties</h3>
+        <h3 lang="ar" dir="rtl">حفلات الخطوبة</h3>
+      </article>
+
+      <!-- Catering -->
+      <article class="event-card">
+        <div class="event-icon" aria-hidden="true">
+          <i class="bi bi-egg-fried"></i>
+        </div>
+        <h3>Catering</h3>
+        <h3 lang="ar" dir="rtl">خدمات الكاترينج</h3>
+      </article>
+
+      <!-- Private Gatherings -->
+      <article class="event-card">
+        <div class="event-icon" aria-hidden="true">
+          <i class="bi bi-cup-hot"></i>
+        </div>
+        <h3>Private Gatherings</h3>
+        <h3 lang="ar" dir="rtl">التجمعات الخاصة</h3>
+      </article>
+
+    </div>
+  </div>
+</section>
+<!-- End Events Section -->
   
 
     <!-- Menu Section -->
@@ -729,6 +787,123 @@ ${
     
     });
     </script>
+<!-- Sparta Cafe Background Music -->
+<audio
+  id="spartaMusic"
+  autoplay
+  loop
+  preload="auto"
+  playsinline
+>
+  <source src="assets/audio/sparta-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicToggle" type="button" title="Play / Pause Music">
+  ♪
+</button>
+
+<style>
+  #musicToggle {
+  position: fixed;
+  bottom: 28px;
+  left: 24px;
+  z-index: 99999;
+
+  width: 44px;
+  height: 44px;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #d6a354;
+  border-radius: 50%;
+  background: #d6a354;
+  color: #17130d;
+
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#musicToggle:hover {
+  background: #e6bd79;
+  transform: translateY(-2px);
+}
+</style>
+
+<script>
+(() => {
+  const music = document.getElementById("spartaMusic");
+  const button = document.getElementById("musicToggle");
+
+  music.volume = 0.3;
+
+  function updateButton() {
+    button.textContent = music.paused ? "♪" : "Ⅱ";
+    button.title = music.paused ? "Play music" : "Pause music";
+  }
+
+  // Attempt autoplay as soon as the page loads.
+  function startMusic() {
+    music.play()
+      .then(updateButton)
+      .catch(() => {
+        // Chrome may block autoplay with sound.
+        updateButton();
+      });
+  }
+
+  button.addEventListener("click", async () => {
+    try {
+      if (music.paused) {
+        await music.play();
+      } else {
+        music.pause();
+      }
+    } catch (error) {
+      console.warn("Music playback was blocked:", error);
+    }
+    updateButton();
+  });
+
+  music.addEventListener("play", updateButton);
+  music.addEventListener("pause", updateButton);
+
+  if (document.readyState === "complete") {
+    startMusic();
+  } else {
+    window.addEventListener("load", startMusic, { once: true });
+  }
+})();
+</script>
+
+<style>
+  /* English product name */
+  .menu-item-english {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+  }
+
+  /* Arabic product name */
+  .menu-item-arabic {
+    color: #D9AD6B !important;
+    -webkit-text-fill-color: #D9AD6B !important;
+  }
+
+  /* Product prices */
+  .menu-prices,
+  .menu-prices *,
+  .menu-prices-wrapper,
+  .menu-prices-wrapper * {
+    color: #D9AD6B !important;
+    -webkit-text-fill-color: #D9AD6B !important;
+  }
+</style>
 
 </body>
 
