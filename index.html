@@ -148,6 +148,7 @@
       </div>
     
     </section><!-- /About Section -->
+
 <!-- Events & Celebrations Section -->
 <section id="events" class="events-section">
   <div class="container">
@@ -556,6 +557,12 @@ const menuCategories = [
     image: "assets/img/menu-categories/APPETIZER02.png"
   },
   {
+    name: "Fasting Menu",
+    arabic: "المنيو الصيامي",
+    categories: ["fasting-menu"],
+    image: "assets/img/menu-categories/FASTING-MENU.png"
+  },
+  {
     name: "Desserts",
     arabic: "حلويات",
     categories: ["desserts", "ice-cream"],
@@ -608,8 +615,17 @@ card.innerHTML = `
   categoryItems.innerHTML = '';
 
   data.items
-    .filter(item => category.categories.includes(item.category))
-    .forEach(item => {
+ .filter(item =>
+  category.categories.includes(item.category) ||
+(
+  category.categories.includes("fasting-menu") &&
+    (item.extra_categories || []).includes("fasting-menu")
+  )
+)
+.sort((a, b) => {
+  if (!category.categories.includes("fasting-menu")) return 0;
+  return (a.fasting_order || 999) - (b.fasting_order || 999);
+})    .forEach(item => {
       const div = document.createElement('div');
 
     div.className = item.category === "sandwiches"
